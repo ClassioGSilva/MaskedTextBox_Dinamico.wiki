@@ -1,5 +1,6 @@
 Dando Erro
 
+Class
 Public Function validarDocumento() As String
             txtDocumento.Clear()
             If cmbTipoPessoa.Text = "Juridica" Then
@@ -10,3 +11,17 @@ Public Function validarDocumento() As String
 
             Return True
         End Function
+
+----------------------------------------------------------------------------
+
+Form
+obs>gravar
+
+Dim c As Class1
+
+c.Id = CInt(txtCodigo.Text)
+        c.TipoPessoa = cmbTipoPessoa.Text
+        c.Email = txtEmail.Text
+        c.Documento = txtDocumento.Text
+
+        c.gravar()
